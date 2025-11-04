@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compras da semana</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <button id="back-button">Voltar</button>
+    <h1>Compras da semana</h1>
+  </header>
+
+  <main>
+    <div class="input-group">
+      <input type="text" id="item-input" placeholder="Adicionar novo item" />
+      <button id="add-button">Adicionar item</button>
+    </div>
+
+    <ul id="shopping-list">
+      <!-- Itens pré-cadastrados -->
+    </ul>
+
+    <div id="alert" class="hidden">
+      <span>O item foi removido da lista</span>
+      <button id="close-alert">X</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
